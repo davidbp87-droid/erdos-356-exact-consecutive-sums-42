@@ -1,0 +1,3 @@
+witnesses OK; brute-force exact agreement N<=20 OK
+negative control OK (tampered f rejected)
+ALL CHECKS PASS

@@ -1,0 +1,5 @@
+Clean-copy test 2026-12-26: copied publish-356 to /tmp/clean356 (no binary),
+gcc -O2 -o code/solve356 code/solve356.c, verify356.py PASS (witnesses,
+brute N<=20, negative control), driver356.py 30 reproduced f(29)=269,
+f(30)=285 identical to data/table.json. Full driver to 42 not rerun in
+clean copy (23 min); reduced-scale reproduction PASS.
