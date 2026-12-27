@@ -26,8 +26,10 @@ consecutive sums of a (in increasing order). Exact values for N=1..42:
 
 In particular f(42)=542 (f(42)/42²≈0.307), attained e.g. by
 [1..10,12..42] (full set minus 11); witnesses for every N are in
-data/table.json. For N≤23 the full set [1..N] is optimal; from N=24 on the
-optimum deletes one element (11, resp. 13 for 34≤N≤41 in our witnesses).
+data/table.json. For N≤23 the full set [1..N] is optimal; from N=24 on
+our witnesses delete exactly one element: 11 at N=24, **7 at N=25**
+(not 11, as an earlier summary implied; corrected 2026-12-27 after
+review), 11 for 26≤N≤33, 13 for 34≤N≤41, and 11 at N=42.
 The table also records, for each witness, the longest run of consecutive
 integers >N representable as a consecutive sum (e.g. 20 for 34≤N≤41, 15
 for N=42); these runs are witness data, not maxima over all a.
@@ -75,3 +77,11 @@ AI assistance by Muse (Meta) Spark 1.3 wrote and ran the code and checks.
 David Balsa authorised this work and did not personally check the
 mathematics. Not peer reviewed. Publication consent: yes.
 Signed: David Balsa <davidbp87@gmail.com> (GitHub davidbp87-droid).
+
+## Reviewer note (2026-12-27)
+
+The Erdős Problem a Day reviewer reproduced all 42 values with a search
+run in the opposite order, noted the N=25 omission correction above,
+and reported that the sequence 1, 3, 5, 9, 12, 16, ... does not appear
+to be in OEIS and would be worth submitting there. That OEIS remark is
+the reviewer's, cited here; no OEIS submission is claimed.
